@@ -1,0 +1,184 @@
+   *{
+    margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+    font-family: sans-serif;
+    }
+    body{
+         background-color:   white;
+         color: #ffffff;
+    }
+
+    a{
+      text-decoration: none;
+      color: white;
+    }
+    li{
+     list-style: none;
+     font-size: 36px;
+    }
+    nav{
+      background-color: black;
+      padding: 1rem 4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      height: 90px;
+      top: 0;
+    }
+    nav ul{
+      display: flex;
+      align-items: center;
+      gap: 70px;
+    }
+    nav ul li a{
+      font-size: 18px;
+    }
+    nav ul li a::after{
+      content: '';
+      display: block;
+      width: 0;
+      height: 2px;
+      background-color: rgb(255, 102, 13);
+      margin-right: auto;
+      transition: 0.5s;
+    }
+    nav ul li a:hover::after{
+       width: 100%;
+    }
+    nav ul li a::after{
+      color: blue;
+      
+    }
+    .hero{
+        background-image: url('OA-140_Grey_Wood_Planks_WW_GREYWOODPLANKSWW.webp');
+        height: 600px;
+    }
+    .tex{
+        color: white;
+        font-size: 60px;
+        justify-content: center;
+        text-align: center;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        padding-top: 13%;
+    }
+    p{
+        color: black;
+        font-size: 35px;
+        padding-top: 2%;
+           font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    button{
+        border-radius: 15px;
+        background-color: black;
+        color: white;
+        padding: 9px 9px;
+        font-size: 35px;
+        margin-top: 3%;
+    }
+    span{
+        color: rgb(255, 99, 27);
+        font-size: 55px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .bara{
+        justify-content: center;
+        display: flex;
+        background-color: white;
+        gap: 45px;
+        margin-top: 4%;
+    }
+    .img1{
+         height: 250px;
+        width: 300px;
+        border: 1px solid gray;
+        background-color: white;
+        justify-content: center;
+          padding-top: 3%;
+    }
+     .img2{
+        height: 250px;
+        width: 300px;
+        border: 1px solid gray;
+        background-color: white;
+        justify-content: center;
+          
+    }
+     .img3{
+        height: 250px;
+        width: 300px;
+        border: 1px solid gray;
+        background-color: white;
+        justify-content: center;
+        padding-top: 3%;
+    }
+     .img4{
+        height: 250px;
+        width: 300px;
+        border: 1px solid gray;
+        background-color: white;
+        justify-content: center;
+        padding-top: 3%;
+    }
+    h1{
+        color: black;
+        font-size: 60px;
+        margin-top: 3%;
+           font-family: sans-serif;
+     
+    }
+    .futcon{
+      background-color: black;
+      height: 200px;
+      width: auto;
+    }
+    .fotp{
+      color: rgb(100, 97, 97);
+      padding-top: 11%;
+      font-size: 25px;
+    }
+   @media (max-width: 425px) {
+  .hero {
+    padding: 20px;
+    width: 150%;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  button {
+    width: 50%;
+    font-size: 18px;
+    padding: 14px;
+  }
+}
+@media (max-width: 425px) {
+  .bara {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .img-box {
+    max-width: 90%;
+  }
+
+  h1 {
+    font-size: 1.5em;
+  }
+}
+@media (max-width: 425px) {
+  .fotp {
+    font-size: 20px;
+    padding-right: 25%;
+    color: gray;
+  }
+  .futcon{
+    width: 150%;
+  }
+}

@@ -1,0 +1,837 @@
+  *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+    }
+       body{
+         background-color:   rgb(36, 26, 26);
+         color: #ffffff;
+    }
+    a{
+      text-decoration: none;
+      color: white;
+    }
+    li{
+     list-style: none;
+     font-size: 36px;
+    }
+    nav{
+      background-color: black;
+      padding: 1rem 4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      height: 90px;
+      top: 0;
+    }
+    nav ul{
+      display: flex;
+      align-items: center;
+      gap: 50px;
+    }
+    nav ul li a{
+      font-size: 18px;
+    }
+    nav ul li a::after{
+      content: '';
+      display: block;
+      width: 0;
+      height: 2px;
+      background-color: red;
+      margin-right: auto;
+      transition: 0.5s;
+    }
+    nav ul li a:hover::after{
+       width: 100%;
+    }
+    nav ul li a::after{
+      color: blue;
+    }
+ 
+  
+    h2{
+      font-size: 60px;
+      color: white;
+      margin-top: -5%;
+      margin-top: 3%;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    span{
+      color: rgb(255, 155, 32);
+      font-size: 55px;
+    }   
+    
+  .con{
+    background-color:  rgb(36, 26, 26);
+    height: 700px;
+    display: flex;
+     gap: 5%;
+  }
+  .box1{
+     width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+ 
+  }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+ .box2{
+     width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+ 
+  }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+ .box3{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+ }
+  
+ 
+  
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+  .con1{
+    background-color:  rgb(36, 26, 26);
+    height: 700px;
+    display: flex;
+     gap: 5%;
+     
+  }
+  .box5{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  
+ 
+  
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+   .box4{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  
+ 
+  
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+   .box5{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  
+ 
+  
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+   .box6{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+   .con2{
+    background-color:  rgb(36, 26, 26);
+    height: 700px;
+    display: flex;
+    margin-top: -4%;
+     gap: 5%;
+     
+  }
+   .box7{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+   .box8{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+  .box9{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+ .con3{
+      background-color:  rgb(36, 26, 26);
+    height: 700px;
+    display: flex;
+    margin-top: -4%;
+     gap: 5%;
+ }
+   .box10{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+  .box11{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+ .box12{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+ .con4{
+      background-color:  rgb(36, 26, 26);
+    height: 700px;
+    display: flex;
+    margin-top: -4%;
+     gap: 5%;
+ }
+   .box13{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+  .box14{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+ .box15{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+  .con5{
+      background-color:  rgb(36, 26, 26);
+    height: 700px;
+    display: flex;
+    margin-top: -4%;
+     gap: 5%;
+ }
+  .box16{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+ .box17{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+
+  .box18{
+      width: 500px;
+     height: 500px;
+     border: 1px solid rgb(255, 255, 255);
+     background-color: white;
+     margin-top: -6%;
+  
+ }
+  .w1{
+    font-size: 25px;
+    color: black;
+    padding-right: 2%;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .paisy{
+  text-align: right;
+  color: orange;
+  font-size: 25px;
+  padding-left: 30%;
+ }
+ p{
+  color: gray;
+  font-size: 20px;
+  margin-top: 4%;
+  padding-left: 3%;
+ }
+     .futcon{
+      background-color: black;
+      height: 200px;
+      width: auto;
+      margin-top: -17%;
+    }
+    .fotp{
+      color: gray;
+      padding-top: 11%;
+      font-size: 25px;
+    }
+  
+@media (max-width: 425px) {
+  .con {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .con > div {
+    flex: 1 1 90%; 
+  }
+  .box1{
+    width: 90%;
+    height: 50%;
+  }
+   .box2{
+    width: 90%;
+    height: 50%;
+  }
+   .box3{
+    width: 90%;
+    height: 50%;
+  }
+
+  .w1 {
+    font-size: 20px;
+  }
+
+  .con p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 425px) {
+  .con1 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .con > div{
+    flex: 1 1 90%; 
+  }
+  .box4{
+    width: 90%;
+    height: 50%;
+  }
+   .box5{
+    width: 90%;
+    height: 50%;
+  }
+   .box6{
+    width: 90%;
+    height: 50%;
+  }
+
+  .w1 {
+    font-size: 20px;
+  }
+
+  .con1 p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 425px) {
+  .con2 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .con > div{
+    flex: 1 1 90%; 
+  }
+  .box7 {
+    width: 90%;
+    height: 50%;
+  }
+   .box8 {
+    width: 90%;
+    height: 50%;
+  }
+   .box9{
+    width: 90%;
+    height: 50%;
+  }
+
+  .w1 {
+    font-size: 20px;
+  }
+
+  .con2 p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 425px) {
+  .con3 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .con > div{
+    flex: 1 1 90%; 
+  }
+  .box10 {
+    width: 90%;
+    height: 50%;
+  }
+   .box11 {
+    width: 90%;
+    height: 50%;
+  }
+   .box12{
+    width: 90%;
+    height: 50%;
+  }
+
+  .w1 {
+    font-size: 20px;
+  }
+
+  .con2 p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 425px) {
+  .con4 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .con > div{
+    flex: 1 1 90%; 
+  }
+  .box13 {
+    width: 90%;
+    height: 50%;
+  }
+   .box14 {
+    width: 90%;
+    height: 50%;
+  }
+   .box15{
+    width: 90%;
+    height: 50%;
+  }
+
+  .w1 {
+    font-size: 20px;
+  }
+
+  .con2 p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 425px) {
+  .con5 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .con > div{
+    flex: 1 1 90%; 
+  }
+  .box16 {
+    width: 90%;
+    height: 50%;
+  }
+   .box17 {
+    width: 90%;
+    height: 50%;
+  }
+   .box18{
+    width: 90%;
+    height: 50%;
+  }
+
+  .w1 {
+    font-size: 20px;
+  }
+
+  .con2 p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 425px) {
+  .fotp {
+   color: gray;
+   padding-right: 23%;
+  }
+
+  .futcon {
+    background-color: #000000;
+    width: 150%;
+    padding: 10px;
+    margin-top: 80%;
+    
+  }
+}
